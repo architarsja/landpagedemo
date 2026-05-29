@@ -4,36 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Beauty Products</title>
+
     <style>
         *{
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
+
+        html{
+            scroll-behavior: smooth;
+        }
+
         body{
             font-family: Arial, sans-serif;
             background:#dcadad;
+        }
+
+        /* HERO SECTION */
+        .hero{
             display: flex;
             align-items:center;
             justify-content:space-between;
-            height:100vh;
+            min-height:100vh;
         }
+
         .left{
             width:70%;
-            height:100%;
-            position:relative;
+            height:100vh;
             overflow:hidden;
-            margin: left;
         }
+
         .left img{
             width:100%;
             height:100%;
             object-fit:cover;
         }
+
         .right{
             width:60%;
             padding:80px;
         }
+
         .right h1{
             font-size:60px;
             font-family: "Brush Script MT", cursive;
@@ -42,14 +54,15 @@
             color:#222;
             margin-bottom:25px;
         }
+
         .right p{
             width:420px;
             font-size:15px;
             line-height:1.8;
             color:black;
-            justify-content: center;
             margin-bottom:35px;
         }
+
         .btn{
             background:#000;
             color:#fff;
@@ -58,26 +71,179 @@
             letter-spacing:2px;
             font-size:12px;
             transition: 0.3s;
+            display: inline-block;
         }
+
         .btn:hover{
             background: #333;
         }
+        .products{
+            padding:80px;
+            background:#fff;
+        }
+
+        .products h2{
+            text-align:center;
+            font-size:40px;
+            margin-bottom:50px;
+            color:#222;
+        }
+
+        .product-container{
+            display:flex;
+            gap:30px;
+            justify-content:center;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:300px;
+            background:#f7f7f7;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card img{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .card-content h3{
+            margin-bottom:15px;
+            color:#222;
+        }
+
+        .card-content p{
+            font-size:14px;
+            line-height:1.7;
+            color:#555;
+        }
     </style>
 </head>
+
 <body>
-    <div class="left">
-        <img src="https://media.istockphoto.com/id/1494935138/photo/organic-cosmetics-with-ingredients.jpg?s=612x612&w=0&k=20&c=CU-pj99HM11FO2IDnQfBW_7lw7_0D-n_gBQaLmgc00Y=">
-    </div>
-    <div class="right">
-        <h1>Natural Beauty</h1>
-        <p>
-            Our natural beauty app brings you skincare products made with pure and organic ingredients.
-            Explore a wide range of herbal cosmetics designed to nourish and protect your skin naturally.
-            We focus on safe, chemical-free beauty solutions for healthy and glowing skin.
-            Experience the perfect blend of nature and skincare with products crafted for everyday care.
-            Feel confident and beautiful with the goodness of nature in every product.
-        </p>
-        <a href="#" class="btn">Learn More</a>
-    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="left">
+            <img src="https://media.istockphoto.com/id/1494935138/photo/organic-cosmetics-with-ingredients.jpg?s=612x612&w=0&k=20&c=CU-pj99HM11FO2IDnQfBW_7lw7_0D-n_gBQaLmgc00Y=">
+        </div>
+
+        <div class="right">
+            <h1>Natural Beauty</h1>
+
+            <p>
+                Our natural beauty app brings you skincare products made with pure and organic ingredients.
+                Explore a wide range of herbal cosmetics designed to nourish and protect your skin naturally.
+                We focus on safe, chemical-free beauty solutions for healthy and glowing skin.
+                Experience the perfect blend of nature and skincare with products crafted for everyday care.
+                Feel confident and beautiful with the goodness of nature in every product.
+            </p>
+
+            <!-- SCROLL BUTTON -->
+            <a href="#products" class="btn">Learn More</a>
+        </div>
+
+    </section>
+    <section class="products" id="products">
+
+        <h2>Our Beauty Products</h2>
+
+        <div class="product-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Herbal Face Cream</h3>
+
+                    <p>
+                        Made with aloe vera and natural oils, this cream keeps your skin soft,
+                        hydrated, and glowing throughout the day.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=800&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Organic Skincare Kit</h3>
+
+                    <p>
+                        A complete skincare package with cleanser, toner, and moisturizer
+                        created using safe herbal ingredients.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Natural Hair Oil</h3>
+
+                    <p>
+                        Enriched with coconut and hibiscus extracts to strengthen hair,
+                        reduce hair fall, and improve shine naturally.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Vitamin C Serum</h3>
+
+                    <p>
+                        Brightens dull skin and helps reduce dark spots using natural
+                        vitamin-rich ingredients for a healthy glow.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1601612628452-9e99ced43524?q=80&w=800&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Rose Water Toner</h3>
+
+                    <p>
+                        Refresh your skin with pure rose extracts that tighten pores
+                        and provide long-lasting freshness.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?q=80&w=800&auto=format&fit=crop">
+
+                <div class="card-content">
+                    <h3>Body Butter Lotion</h3>
+
+                    <p>
+                        Deep moisturizing lotion enriched with shea butter and cocoa
+                        extracts for smooth and nourished skin.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
 </body>
 </html>
